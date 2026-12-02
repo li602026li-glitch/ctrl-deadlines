@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.cache/
+.tools/
+*.tsbuildinfo
+.DS_Store
+# 构建时自动生成的日历文件（npm run build 会重新生成）
+public/calendar.ics
+public/ics/

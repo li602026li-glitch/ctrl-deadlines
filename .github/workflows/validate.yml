@@ -1,0 +1,55 @@
+name: Validate Deadlines
+
+on:
+  schedule:
+    # 每周一 UTC 03:17
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'data/**'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run data validation
+        id: check
+        continue-on-error: true
+        run: |
+          node scripts/check-deadlines.mjs --format markdown > report.md
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Prepare issue body
+        if: steps.check.outputs.exit_code != '0' && github.event_name != 'pull_request'
+        run: |
+          {
+            echo "数据自动校验发现问题（$(date -u +%Y-%m-%d)）："
+            echo ""
+            cat report.md
+            echo ""
+            echo "---"
+            echo "> 由 validate-deadlines workflow 自动生成。修复方式见 [CONTRIBUTING.md](../../CONTRIBUTING.md)。"
+          } > issue.md
+
+      - name: Create or update issue
+        if: steps.check.outputs.exit_code != '0' && github.event_name != 'pull_request'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: 'Deadline 数据维护提醒'
+          content-filepath: ./issue.md
+          update-existing: true

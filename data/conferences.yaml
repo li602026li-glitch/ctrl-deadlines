@@ -1,0 +1,202 @@
+# ============================================================
+# CtrlDeadlines · 控制会议截稿数据
+#
+# 修改流程：fork → 编辑本文件 → 运行 `npm run check` → 提 PR
+# 字段说明见 CONTRIBUTING.md
+#
+# 时间格式：
+#   deadline: "2027-03-19"                     # 仅日期 → 视为该日 23:59 AoE
+#   deadline: "2026-09-15T17:00:00-04:00"      # 明确时区（ISO 8601，含偏移）
+#   AoE（Anywhere on Earth，UTC-12）惯例直接写日期即可
+#   date_start / date_end: YYYY-MM-DD
+#
+# tags 可选值：mpc, nonlinear, linear, estimation, robotics, learning,
+#   networked, optimization, process, motion, adaptive, intelligent,
+#   systems, cyber
+# related: true 表示强相关领域（机器人/学习等），核心控制会议填 false 或省略
+#
+# 数据更新时间：2026-12-01
+# ============================================================
+
+- id: ifac-nmpc-2027
+  short: NMPC
+  name: 9th IFAC Conference on Nonlinear Model Predictive Control
+  name_zh: ""
+  series: IFAC NMPC
+  year: 2027
+  location: Hamburg, Germany
+  country: Germany
+  date_start: 2027-09-13
+  date_end: 2027-09-16
+  deadline: "2026-12-21"
+  website: https://conferences.ifac-control.org/nmpc2027/
+  tags: [mpc, nonlinear, optimization]
+  note: "官网仅公布日期，未注明时区（按 AoE 惯例）"
+
+- id: ifac-acndc-2027
+  short: ACNDC
+  name: 8th IFAC Conference on Analysis and Control of Nonlinear Dynamics and Chaos
+  name_zh: ""
+  series: IFAC ACNDC
+  year: 2027
+  location: Frascati, Italy
+  country: Italy
+  date_start: 2027-06-09
+  date_end: 2027-06-11
+  deadline: "2026-12-31"
+  website: https://conferences.ifac-control.org/acndc2027/
+  tags: [nonlinear, systems]
+
+- id: ifac-lhmnc-2027
+  short: LHMNC
+  name: 8th IFAC Workshop on Lagrangian and Hamiltonian Methods for Nonlinear Control
+  name_zh: ""
+  series: IFAC LHMNC
+  year: 2027
+  location: 地点待定
+  country: ""
+  date_start: 2027-06-30
+  date_end: 2027-07-02
+  deadline: "2027-01-18"
+  website: https://ifac-control.org/conferences/lhmnc-2027/
+  tags: [nonlinear]
+  note: "地点待官方公布"
+
+- id: ifac-adhs-2027
+  short: ADHS
+  name: 9th IFAC Conference on Analysis and Design of Hybrid Systems
+  name_zh: ""
+  series: IFAC ADHS
+  year: 2027
+  location: 地点待定
+  country: ""
+  date_start: 2027-07-21
+  date_end: 2027-07-23
+  deadline: "2027-01-22"
+  website: https://ifac-control.org/conferences/adhs-2027/
+  tags: [systems, cyber]
+  note: "地点待官方公布"
+
+- id: ifac-rocond-lpvs-2027
+  short: ROCOND/LPVS
+  name: Joint 12th IFAC Symposium on Robust Control Design and 7th IFAC Workshop on Linear Parameter Varying Systems
+  name_zh: ""
+  series: IFAC ROCOND/LPVS
+  year: 2027
+  location: Fortaleza, Brazil
+  country: Brazil
+  date_start: 2027-07-28
+  date_end: 2027-07-30
+  deadline: "2027-01-31"
+  website: https://ifac-control.org/conferences/rocond-lpvs-2027/
+  tags: [linear, systems]
+  note: "会议官网 https://sba.org.br/rocondlpvs2027 部分网络不可达"
+
+- id: ifac-cams-2027
+  short: CAMS
+  name: 14th IFAC Conference on Control Applications in Marine Systems
+  name_zh: ""
+  series: IFAC CAMS
+  year: 2027
+  location: 地点待定
+  country: ""
+  date_start: 2027-10-04
+  date_end: 2027-10-07
+  deadline: "2027-02-01"
+  website: https://ifac-control.org/conferences/cams-2027/
+  tags: [motion, systems]
+  note: "地点待官方公布"
+
+- id: ieee-ccta-2027
+  short: CCTA
+  name: 11th IEEE Conference on Control Technology and Applications
+  name_zh: ""
+  series: IEEE CCTA
+  year: 2027
+  location: Hiroshima, Japan
+  country: Japan
+  date_start: 2027-08-23
+  date_end: 2027-08-25
+  deadline: "2027-02-07"
+  final_deadline: "2027-06-23"
+  website: https://ccta2027.ieeecss.org/
+  tags: [systems]
+  note: "通知 2027-05-15；late-breaking 2027-06-30"
+
+- id: ieee-iros-2027
+  short: IROS
+  name: IEEE/RSJ International Conference on Intelligent Robots and Systems
+  name_zh: ""
+  series: IEEE IROS
+  year: 2027
+  location: Florence, Italy
+  country: Italy
+  date_start: 2027-09-26
+  date_end: 2027-10-01
+  deadline: "2027-03-01"
+  website: https://iros2027.org/
+  tags: [robotics, intelligent]
+  related: true
+  note: "官方信息未确认（官网暂不可达），deadline 来自第三方追踪站，请以官网为准"
+
+- id: ieee-cdc-2027
+  short: CDC
+  name: 66th IEEE Conference on Decision and Control
+  name_zh: ""
+  series: IEEE CDC
+  year: 2027
+  location: Lisbon, Portugal
+  country: Portugal
+  date_start: 2027-12-14
+  date_end: 2027-12-17
+  deadline: "2027-03-31"
+  website: https://cdc2027.ieeecss.org/
+  tags: [systems, nonlinear]
+  note: "L-CSS+CDC 联合投稿截稿 2027-03-17；邀请分会 2027-03-24；通知 2027-07-15"
+
+- id: ecc-2027
+  short: ECC
+  name: European Control Conference 2027
+  name_zh: ""
+  series: ECC
+  year: 2027
+  location: Brussels, Belgium
+  country: Belgium
+  date_start: 2027-07-13
+  date_end: 2027-07-16
+  deadline: "2026-11-09"
+  final_deadline: "2027-04-05"
+  website: https://ecc27.euca-ecc.org/
+  tags: [systems]
+  note: "全文截稿已过（延期后 2026-11-09）；提案截止 2027-01-31；通知 2027-03-05"
+
+- id: acc-2027
+  short: ACC
+  name: American Control Conference 2027
+  name_zh: ""
+  series: ACC
+  year: 2027
+  location: Philadelphia, USA
+  country: USA
+  date_start: 2027-07-06
+  date_end: 2027-07-09
+  deadline: "2026-09-25"
+  website: https://acc2027.a2c2.org/
+  tags: [systems]
+  note: "全文截稿已过（2026-09-25，个别追踪站显示延期至 2026-10-02）"
+
+- id: ieee-icra-2027
+  short: ICRA
+  name: IEEE International Conference on Robotics and Automation 2027
+  name_zh: ""
+  series: IEEE ICRA
+  year: 2027
+  location: Seoul, South Korea
+  country: South Korea
+  date_start: 2027-05-24
+  date_end: 2027-05-28
+  deadline: "2026-09-16T23:59:00-08:00"
+  website: https://2027.ieee-icra.org/
+  tags: [robotics]
+  related: true
+  note: "全文截稿已过（2026-09-16 23:59 PST）；通知 2027-01-31"
