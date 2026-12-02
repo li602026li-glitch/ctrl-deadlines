@@ -6,6 +6,7 @@ import { useNow } from './useNow'
 
 export function fmtLocal(iso: string): string {
   return new Intl.DateTimeFormat('zh-CN', {
+    year: 'numeric',
     month: 'long',
     day: 'numeric',
     hour: '2-digit',
